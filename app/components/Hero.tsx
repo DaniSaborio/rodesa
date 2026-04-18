@@ -11,17 +11,17 @@ export function Hero() {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
-                Tu mueble merece lo mejor
+                Tu mueble merece una segunda oportunidad
               </h1>
               <p className="text-xl text-slate-600 leading-relaxed max-w-xl">
-                Tapicería profesional de muebles y asientos de motos. Transformamos tus espacios con calidad y dedicación.
+                Tapicería profesional de muebles y asientos de vehiculos. Transformamos tus muebles con calidad y dedicación.
               </p>
             </div>
 
             <div className="space-y-3 pt-4">
               <div className="flex items-center gap-2 text-slate-700">
                 <MapPin size={20} className="text-fuchsia-600" />
-                <span className="font-medium">Servimos a San Carlos, Alajuela y alrededores</span>
+                <span className="font-medium">Servimos a Venecia, Aguas Zarcas, Rio Cuarto y alrededores</span>
               </div>
               <p className="text-slate-500 ml-7">San Martín de Venecia, Alajuela</p>
             </div>

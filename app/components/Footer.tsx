@@ -26,40 +26,13 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Enlaces rápidos */}
-          <div>
-            <h3 className="text-lg font-bold text-slate-900 mb-6">Enlaces Rápidos</h3>
-            <ul className="space-y-3">
-              <li>
-                <a href="#inicio" className="text-slate-600 hover:text-fuchsia-700 transition font-medium">
-                  Inicio
-                </a>
-              </li>
-              <li>
-                <a href="#servicios" className="text-slate-600 hover:text-fuchsia-700 transition font-medium">
-                  Servicios
-                </a>
-              </li>
-              <li>
-                <a href="#trabajos" className="text-slate-600 hover:text-fuchsia-700 transition font-medium">
-                  Trabajos
-                </a>
-              </li>
-              <li>
-                <a href="#contacto" className="text-slate-600 hover:text-fuchsia-700 transition font-medium">
-                  Contacto
-                </a>
-              </li>
-            </ul>
-          </div>
-
           {/* Contacto */}
           <div>
             <h3 className="text-lg font-bold text-slate-900 mb-6">Contáctanos</h3>
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-slate-600 hover:text-fuchsia-700 transition cursor-pointer">
                 <Phone size={18} className="flex-shrink-0 text-fuchsia-700" />
-                <span className="font-medium">Agrega tu teléfono</span>
+                <span className="font-medium">+506 8713-2076</span>
               </div>
               <div className="flex items-center gap-3 text-slate-600 hover:text-fuchsia-700 transition cursor-pointer">
                 <MessageCircle size={18} className="flex-shrink-0 text-fuchsia-700" />
